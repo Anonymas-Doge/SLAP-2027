@@ -17,7 +17,8 @@ add_library(gait_core STATIC src/gait/gait_params.cpp
                              src/gait/stance_trajectory.cpp
                              src/gait/swing_trajectory.cpp
                              src/gait/foot_placement.cpp
-                             src/gait/leg_velocity.cpp)
+                             src/gait/leg_velocity.cpp
+                             src/gait/gait_generator.cpp)
 
 add_executable(layer3_node src/main.cpp src/layer3_manager.cpp)
 
@@ -57,7 +58,8 @@ if(BUILD_TESTING)
                                 test/test_stance_trajectory.cpp
                                 test/test_swing_trajectory.cpp
                                 test/test_leg_velocity.cpp
-                                test/test_foot_placement.cpp)
+                                test/test_foot_placement.cpp
+                                test/test_gait_generator.cpp)
     target_link_libraries(test_layer3
                           gait_core)
 endif()
