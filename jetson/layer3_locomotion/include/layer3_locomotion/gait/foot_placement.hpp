@@ -1,8 +1,15 @@
-//
-// Created by root on 11/5/26.
-//
+#pragma once
 
-#ifndef BUILD_FOOT_PLACEMENT_HPP
-#define BUILD_FOOT_PLACEMENT_HPP
+#include "layer3_locomotion/quadruped_types.hpp"
+#include "layer3_locomotion/gait/gait_params.hpp"
 
-#endif //BUILD_FOOT_PLACEMENT_HPP
+namespace quadruped::locomotion {
+
+
+// Touchdown point P3 = stance start (s = 0)
+[[nodiscard]] Vector3f computeTouchdownPosition(const Twist2D& cmd,
+                                        const GaitParams& params,
+                                        LegIndex index);
+
+
+} // namespace quadruped::locomotion
