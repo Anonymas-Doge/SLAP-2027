@@ -14,7 +14,7 @@ constexpr uint8_t MCP2518FD_CS_PIN = 10;
 constexpr uint8_t MCP2518FD_INT_PIN = 9;
 constexpr uint8_t BNO085_CS_PIN = 7;
 constexpr uint8_t BNO085_INT_PIN = 6;
-constexpr uint8_t BNO085_RESET_PIN = 255; // 255 means no reset line
+constexpr uint8_t BNO085_RESET_PIN = 8;
 constexpr uint8_t ESTOP_PIN = 5;
 constexpr bool ESTOP_ACTIVE_LOW = true;
 constexpr uint8_t DRIVER_ENABLE_PIN = 255; // optional hardware cutoff; 255 = absent
