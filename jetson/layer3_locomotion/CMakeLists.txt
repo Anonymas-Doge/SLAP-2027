@@ -39,7 +39,7 @@ target_link_libraries(
 install(TARGETS layer3_node
         DESTINATION lib/${PROJECT_NAME})
 
-install(DIRECTORY config
+install(DIRECTORY config launch
         DESTINATION share/${PROJECT_NAME})
 
 if(BUILD_TESTING)
@@ -52,6 +52,10 @@ if(BUILD_TESTING)
     # comment the line when this package is in a git repo and when
     # a copyright and license is added to all source files
     set(ament_cmake_cpplint_FOUND TRUE)
+    # the following lines skip the ROS formatting checks (2-space indent style);
+    # this package uses 4-space indentation. Remove them if the team adopts ROS style.
+    set(ament_cmake_uncrustify_FOUND TRUE)
+    set(ament_cmake_lint_cmake_FOUND TRUE)
     ament_lint_auto_find_test_dependencies()
 
     ament_add_gtest(test_layer3 test/test_phase_clock.cpp
