@@ -1,0 +1,493 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "tn__TOPSCADAssembly_pF8"
+    doc = """Generated from Composed Stage of root layer C:\\Users\\keena\\Documents\\SLAP-2027\\sim\\urdf\\urdf\\SLAP\\.asset-transformer-qy661_fn\\payloads\\base.usd
+"""
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "tn__TOPSCADAssembly_pF8" (
+    prepend apiSchemas = ["GeomModelAPI"]
+    assetInfo = {
+        string name = "TOPS CAD Assembly"
+    }
+    displayName = "TOPS CAD Assembly"
+    kind = "component"
+    uiHints = {
+        string displayName = "TOPS CAD Assembly"
+    }
+)
+{
+    float3[] extentsHint = [(-0.30159965, -0.187, -0.33274138), (0.23000048, 0.18700045, 0.32722685), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.30159965, -0.187, -0.33274138), (0.23000048, 0.18700045, 0.32722685)]
+
+    def Scope "Materials"
+    {
+    }
+
+    def Scope "Geometry"
+    {
+        def Xform "base_link"
+        {
+            def Xform "chassis_link"
+            {
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "chassis_link" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/chassis_link>
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "FL_HAA"
+                {
+                    quatf xformOp:orient = (0.49999815, 0.5, 0.50000185, 0.5)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.105, 0.055, -0.0027522)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "FL_HAA" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/FL_HAA>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "FL_HFE"
+                    {
+                        quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0.0610000000017198, 0, 0.0570000000001782)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "FL_HFE" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/FL_HFE>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "FL_KFE"
+                        {
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.0994987437100913, -0.150000000000391, 0.057999999999998)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Xform "FL_KFE" (
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/FL_KFE>
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "FL_KFE_1" (
+                                displayName = "FL_KFE"
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/FL_KFE_1>
+                                uiHints = {
+                                    string displayName = "FL_KFE"
+                                }
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+                        }
+
+                        def Xform "FL_HFE_1" (
+                            displayName = "FL_HFE"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/FL_HFE_1>
+                            uiHints = {
+                                string displayName = "FL_HFE"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "FL_HAA_1" (
+                        displayName = "FL_HAA"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/FL_HAA_1>
+                        uiHints = {
+                            string displayName = "FL_HAA"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "FR_HAA"
+                {
+                    quatf xformOp:orient = (0.49999815, 0.5, 0.50000185, 0.5)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.102, -0.055, -0.0027522)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "FR_HAA" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/FR_HAA>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "FR_HFE"
+                    {
+                        quatf xformOp:orient = (1.1714554e-15, 0.70710677, -1.1193691e-15, 0.70710677)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (-0.0610000000099869, 0, 0.0599999999999569)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "FR_HFE" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/FR_HFE>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "FR_KFE"
+                        {
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (-0.0994987437140164, -0.149999999997773, 0.0579999999999998)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Xform "FR_KFE" (
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/FR_KFE>
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "FR_KFE_1" (
+                                displayName = "FR_KFE"
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/FR_KFE_1>
+                                uiHints = {
+                                    string displayName = "FR_KFE"
+                                }
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+                        }
+
+                        def Xform "FR_HFE_1" (
+                            displayName = "FR_HFE"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/FR_HFE_1>
+                            uiHints = {
+                                string displayName = "FR_HFE"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "FR_HAA_1" (
+                        displayName = "FR_HAA"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/FR_HAA_1>
+                        uiHints = {
+                            string displayName = "FR_HAA"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "BL_HAA"
+                {
+                    quatf xformOp:orient = (0.49999815, 0.5, 0.50000185, 0.5)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-0.09065, 0.055, -0.0027522)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "BL_HAA" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/BL_HAA>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "BL_HFE"
+                    {
+                        quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0.0740000000029285, 0, -0.0610000000009706)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "BL_HFE" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/BL_HFE>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "BL_KFE"
+                        {
+                            quatf xformOp:orient = (-1.6081226e-16, -1.6155446e-15, 1, 2.059159e-11)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.11999644374382, -0.134167259376948, 0.000999999997025408)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Xform "BL_KFE" (
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/BL_KFE>
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "BL_KFE_1" (
+                                displayName = "BL_KFE"
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/BL_KFE_1>
+                                uiHints = {
+                                    string displayName = "BL_KFE"
+                                }
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+                        }
+
+                        def Xform "BL_HFE_1" (
+                            displayName = "BL_HFE"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/BL_HFE_1>
+                            uiHints = {
+                                string displayName = "BL_HFE"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "BL_HAA_1" (
+                        displayName = "BL_HAA"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/BL_HAA_1>
+                        uiHints = {
+                            string displayName = "BL_HAA"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "BR_HAA"
+                {
+                    quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-0.0946500000047895, -0.0549999999896037, -0.00275216928188031)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "BR_HAA" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/BR_HAA>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "BR_HFE"
+                    {
+                        quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0.0609999999942884, 0, 0.057000000006366)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "BR_HFE" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/BR_HFE>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "BR_KFE"
+                        {
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (-0.119996443756263, -0.134167259371207, 0.0579999998523434)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Xform "BR_KFE" (
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/BR_KFE>
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "BR_KFE_1" (
+                                displayName = "BR_KFE"
+                                instanceable = true
+                                prepend references = @./instances.usda@</Instances/BR_KFE_1>
+                                uiHints = {
+                                    string displayName = "BR_KFE"
+                                }
+                            )
+                            {
+                                quatd xformOp:orient = (1, 0, 0, 0)
+                                double3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+                        }
+
+                        def Xform "BR_HFE_1" (
+                            displayName = "BR_HFE"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/BR_HFE_1>
+                            uiHints = {
+                                string displayName = "BR_HFE"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "BR_HAA_1" (
+                        displayName = "BR_HAA"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/BR_HAA_1>
+                        uiHints = {
+                            string displayName = "BR_HAA"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "chassis_link_1" (
+                    displayName = "chassis_link"
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/chassis_link_1>
+                    uiHints = {
+                        string displayName = "chassis_link"
+                    }
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+        }
+    }
+
+    def Scope "Physics"
+    {
+    }
+
+    def Scope "VisualMaterials"
+    {
+    }
+}
+

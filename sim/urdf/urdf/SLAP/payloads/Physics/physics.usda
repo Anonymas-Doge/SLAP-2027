@@ -1,0 +1,349 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "tn__TOPSCADAssembly_pF8"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "tn__TOPSCADAssembly_pF8"
+{
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "chassis_link" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsArticulationRootAPI", "NewtonArticulationRootAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+            )
+            {
+                double[] newton:inertia = [0.00760437712740927, 0.00849789665903707, 0.00711099585019066, 4.98591013695657e-7, -0.0000829526818648913, 0.00000494919751383625]
+                bool newton:selfCollisionEnabled = 0
+                point3f physics:centerOfMass = (-0.006745497, 0.00029669655, 0.011805565)
+                float3 physics:diagonalInertia = (0.007097405, 0.0076179504, 0.008497914)
+                float physics:mass = 3.6022289
+                quatf physics:principalAxes = (0.53976446, -0.53795326, -0.45697796, -0.4587284)
+
+                over "FL_HAA" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                )
+                {
+                    double[] newton:inertia = [0.000868750855220859, 0.000521076728499913, 0.000479684513061133, 0.00000271411955514796, 0.00000444157847849211, 3.9654407048096e-7]
+                    point3f physics:centerOfMass = (0.020193808, -0.0002027812, 0.05169993)
+                    float3 physics:diagonalInertia = (0.0004796306, 0.0005210587, 0.0008688228)
+                    float physics:mass = 0.55802876
+                    quatf physics:principalAxes = (-0.7030573, -0.005885338, 0.7111088, 0.00032223927)
+
+                    over "FL_HFE" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                    )
+                    {
+                        double[] newton:inertia = [0.000662292768335328, 0.000517040257502136, 0.00105901664416852, 0.00017233052878227, -0.0000169300773093004, 0.0000254959596627936]
+                        point3f physics:centerOfMass = (0.032300215, -0.048387364, 0.041783854)
+                        float3 physics:diagonalInertia = (0.00040123347, 0.0007766756, 0.0010604407)
+                        float physics:mass = 0.69954133
+                        quatf physics:principalAxes = (0.020488454, 0.4726236, 0.8809578, -0.010979582)
+
+                        over "FL_KFE" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                        )
+                        {
+                            double[] newton:inertia = [0.000161084439801444, 0.000125901435666665, 0.000200160004517402, -0.0000416534814038773, 0.00000137164645450375, 0.00000206898564608703]
+                            point3f physics:centerOfMass = (-0.048328318, -0.072857685, -0.02313505)
+                            float3 physics:diagonalInertia = (0.00009821664, 0.00018870879, 0.00020022046)
+                            float physics:mass = 0.25886077
+                            quatf physics:principalAxes = (0.005772321, 0.8810405, 0.47288424, -0.0107168155)
+                        }
+                    }
+                }
+
+                over "FR_HAA" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                )
+                {
+                    double[] newton:inertia = [0.000868750856863444, 0.000521076705816331, 0.00047968455600824, -0.00000114512072864362, -0.00000441728118087123, 4.01932778696653e-7]
+                    point3f physics:centerOfMass = (-0.02019381, -0.000114419214, 0.0547114)
+                    float3 physics:diagonalInertia = (0.00047963075, 0.00052107655, 0.0008688048)
+                    float physics:mass = 0.55802876
+                    quatf physics:principalAxes = (0.7110957, 0.002123387, -0.7030777, -0.0044987253)
+
+                    over "FR_HFE" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                    )
+                    {
+                        double[] newton:inertia = [0.00066249171610247, 0.000516841306750232, 0.00105901664140058, -0.000172246549082199, 0.0000169051176993707, 0.0000255125157580018]
+                        point3f physics:centerOfMass = (-0.032017343, -0.048575, 0.041783854)
+                        float3 physics:diagonalInertia = (0.00040123347, 0.0007766756, 0.0010604407)
+                        float physics:mass = 0.69954133
+                        quatf physics:principalAxes = (0.01100452, 0.8808207, 0.472879, -0.02047507)
+
+                        over "FR_KFE" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                        )
+                        {
+                            double[] newton:inertia = [0.000161084150513816, 0.000125901309820202, 0.000200160419628103, 0.0000416532906135806, -0.00000137167261387802, 0.00000206896818580989]
+                            point3f physics:centerOfMass = (0.04832832, -0.072857685, -0.02313505)
+                            float3 physics:diagonalInertia = (0.00009821664, 0.00018870838, 0.00020022086)
+                            float physics:mass = 0.25886077
+                            quatf physics:principalAxes = (0.010717417, 0.4728842, 0.8810405, -0.005771094)
+                        }
+                    }
+                }
+
+                over "BL_HAA" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                )
+                {
+                    double[] newton:inertia = [0.000868750857443138, 0.000521076706213277, 0.000479684556214402, 0.00000114512075728258, -0.00000441728116391802, -4.01932579553485e-7]
+                    point3f physics:centerOfMass = (0.02019381, -0.00011441929, -0.0557114)
+                    float3 physics:diagonalInertia = (0.00047963075, 0.00052107655, 0.0008688048)
+                    float physics:mass = 0.55802876
+                    quatf physics:principalAxes = (0.7110957, -0.0021233852, -0.7030777, 0.004498724)
+
+                    over "BL_HFE" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                    )
+                    {
+                        double[] newton:inertia = [0.000597724032888476, 0.000558397568609842, 0.00103638702101733, 0.000177152454188708, -0.0000204139517751288, 0.0000228022456919397]
+                        point3f physics:centerOfMass = (0.037720453, -0.041919813, 0.028620515)
+                        float3 physics:diagonalInertia = (0.00039835236, 0.00075630116, 0.001037855)
+                        float physics:mass = 0.68590546
+                        quatf physics:principalAxes = (0.021878693, 0.4079489, 0.9126902, -0.009775409)
+
+                        over "BL_KFE" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                        )
+                        {
+                            double[] newton:inertia = [0.000175040591744592, 0.000111945209517278, 0.000200160013140518, 0.0000323926264597116, 9.65910628566331e-7, -0.00000228672779047605]
+                            point3f physics:centerOfMass = (0.03399851, -0.08054789, -0.02086495)
+                            float3 physics:diagonalInertia = (0.000098215874, 0.00018870948, 0.00020022046)
+                            float physics:mass = 0.25886065
+                            quatf physics:principalAxes = (-0.010164662, 0.5527791, 0.83323896, 0.006696879)
+                        }
+                    }
+                }
+
+                over "BR_HAA" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                )
+                {
+                    double[] newton:inertia = [0.000868750855029488, 0.00052107672841309, 0.000479684512932597, 0.00000271411952197672, 0.00000444157857253795, 3.96543869299643e-7]
+                    point3f physics:centerOfMass = (0.020193808, -0.00020278124, 0.05169993)
+                    float3 physics:diagonalInertia = (0.0004796306, 0.0005210587, 0.0008688228)
+                    float physics:mass = 0.55802876
+                    quatf physics:principalAxes = (-0.7030573, -0.005885336, 0.7111088, 0.0003222376)
+
+                    over "BR_HFE" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                    )
+                    {
+                        double[] newton:inertia = [0.000610562454617418, 0.000568770604536076, 0.00105901668123021, -0.000185837968968479, 0.0000203916269888197, 0.0000228222123172462]
+                        point3f physics:centerOfMass = (-0.038657285, -0.04347706, 0.041783854)
+                        float3 physics:diagonalInertia = (0.00040123347, 0.0007766756, 0.0010604407)
+                        float physics:mass = 0.6995414
+                        quatf physics:principalAxes = (0.009502914, 0.9125597, 0.40828237, -0.02121374)
+
+                        over "BR_KFE" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                        )
+                        {
+                            double[] newton:inertia = [0.000175039958546878, 0.000111945098136343, 0.000200160757627372, 0.0000323923609229721, -9.65548410087239e-7, 0.00000228688097413133]
+                            point3f physics:centerOfMass = (0.03399851, -0.08054789, -0.02313505)
+                            float3 physics:diagonalInertia = (0.000098215874, 0.00018870874, 0.0002002212)
+                            float physics:mass = 0.25886065
+                            quatf physics:principalAxes = (0.010155147, 0.55277926, 0.8332388, -0.006711064)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        def PhysicsRevoluteJoint "FL_HAA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FL_HAA>
+            point3f physics:localPos0 = (0.105, 0.055, -0.0027522)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.5, -0.49999815, -0.5, 0.50000185)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "FL_HFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FL_HAA>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FL_HAA/FL_HFE>
+            point3f physics:localPos0 = (0.061, 4.3368087e-19, 0.057)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -1.6840286e-16, 0.70710677, -1.110223e-16)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "FL_KFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FL_HAA/FL_HFE>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FL_HAA/FL_HFE/FL_KFE>
+            point3f physics:localPos0 = (0.09949874, -0.15, 0.058)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "FR_HAA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FR_HAA>
+            point3f physics:localPos0 = (0.102, -0.055, -0.0027522)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.5, -0.49999815, -0.5, 0.50000185)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "FR_HFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FR_HAA>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FR_HAA/FR_HFE>
+            point3f physics:localPos0 = (-0.061, 0, 0.06)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -1.2988162e-15, -0.70710677, -9.992007e-16)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "FR_KFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FR_HAA/FR_HFE>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/FR_HAA/FR_HFE/FR_KFE>
+            point3f physics:localPos0 = (-0.09949874, -0.15, 0.058)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "BL_HAA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BL_HAA>
+            point3f physics:localPos0 = (-0.09065, 0.055, -0.0027522)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.49999815, 0.5, 0.50000185, 0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "BL_HFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BL_HAA>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BL_HAA/BL_HFE>
+            point3f physics:localPos0 = (0.074, 0, -0.061)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -1.6840286e-16, 0.70710677, -1.110223e-16)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "BL_KFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BL_HAA/BL_HFE>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BL_HAA/BL_HFE/BL_KFE>
+            point3f physics:localPos0 = (0.11999644, -0.13416725, 0.001)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1.5259665e-15, -1.267445e-16, 2.059175e-11, -1)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "BR_HAA" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BR_HAA>
+            point3f physics:localPos0 = (-0.09465, -0.055, -0.0027521693)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.5, -0.5, 0.5, -0.5)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "BR_HFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BR_HAA>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BR_HAA/BR_HFE>
+            point3f physics:localPos0 = (0.061, 0, 0.057)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710677, -1.2206201e-16, 0.70710677, -5.551115e-17)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsRevoluteJoint "BR_KFE" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BR_HAA/BR_HFE>
+            custom rel physics:body1
+            append rel physics:body1 = </tn__TOPSCADAssembly_pF8/Geometry/base_link/chassis_link/BR_HAA/BR_HFE/BR_KFE>
+            point3f physics:localPos0 = (-0.11999644, -0.13416725, 0.058)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+    }
+}
+
