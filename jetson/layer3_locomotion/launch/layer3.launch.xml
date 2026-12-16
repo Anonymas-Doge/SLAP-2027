@@ -1,0 +1,16 @@
+<!--
+    Starts the Layer 3A gait node with its parameters.
+
+    Usage:
+        ros2 launch layer3_locomotion layer3.launch.xml
+        ros2 launch layer3_locomotion layer3.launch.xml params_file:=/path/to/other.yaml
+-->
+<launch>
+    <!-- Defaults to the installed copy of config/gait_params.yaml -->
+    <arg name="params_file" default="$(find-pkg-share layer3_locomotion)/config/gait_params.yaml"/>
+
+    <!-- name must match the top-level key in the YAML ("layer3") -->
+    <node pkg="layer3_locomotion" exec="layer3_node" name="layer3" output="screen">
+        <param from="$(var params_file)"/>
+    </node>
+</launch>

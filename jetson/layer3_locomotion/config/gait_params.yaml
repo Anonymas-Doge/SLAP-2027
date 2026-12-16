@@ -1,0 +1,28 @@
+# Layer 3A gait parameters (loaded by layer3.launch.xml)
+# All lists are in LegIndex order: FL, FR, RL, RR
+# Units: meters, seconds, radians.
+
+layer3:
+  ros__parameters:
+
+    # Update Timing
+    control_rate_hz: 50.0
+
+    # Gait Timing (WALK)
+    period: 1.0                         # T, seconds per full cycle
+    duty_factor: 0.75                   # β, fraction of the cycle each foot is down
+    offsets: [ 0.5, 0.0, 0.75, 0.25 ]   # lift-off order RL → FL → RR → FR
+
+    # Swing
+    step_height: 0.05           # foot clearance h (m)
+
+    # Speed limits and smoothing
+    max_vx: 0.3                 # m/s
+    max_vy: 0.15                # m/s
+    max_omega_z: 0.8            # rad/s
+    max_linear_accel: 0.5       # m/s²
+    max_angular_accel: 1.0      # rad/s²
+
+    # Geometry: 12 values, (x, y, z) per leg, flattened
+    neutral_positions: [ 0.0, 0.0, -0.20,   0.0, 0.0, -0.20,   0.0, 0.0, -0.20,   0.0, 0.0, -0.20 ]
+    hip_positions: [ 0.15, 0.08, 0.0,   0.15, -0.08, 0.0,   -0.15, 0.08, 0.0,   -0.15, -0.08, 0.0 ]
