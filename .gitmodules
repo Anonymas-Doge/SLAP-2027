@@ -1,0 +1,6 @@
+[submodule "teensy"]
+	path = teensy
+	url = https://github.com/Anonymas-Doge/slap-teensy.git
+[submodule "jetson"]
+	path = jetson
+	url = https://github.com/Anonymas-Doge/slap-jetson.git
